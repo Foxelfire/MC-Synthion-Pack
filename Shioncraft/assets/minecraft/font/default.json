@@ -1,0 +1,14 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_sob.png",
+      "height": 16,
+      "ascent": 15,
+      "chars": [
+        ""
+      ],
+      "filter": {}
+    }
+  ]
+}
