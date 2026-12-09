@@ -9,9 +9,9 @@ Note about the emotes: they're only easily typable if you have the [Symbol Chat 
 #### Step 1:
 - Download both .zips from the releases page (when it releases)
 - Open/find your server files, and go to [your world's name]/datapacks
-- Place the Shioncraft-data.zip in that folder
+- Place the ShionPack-data.zip in that folder
 #### Step 2:
-- Upload the other one, Shioncraft-resource.zip, to [MCPacks](https://mcpacks.dev/)
+- Upload the other one, ShionPack-resource.zip, to [MCPacks](https://mcpacks.dev/)
 - You should get back two things you'll need:
   - #1: A direct download URL for Minecraft to use
   - #2: A really big number (called a SHA-1 Hash) representing the resource pack
