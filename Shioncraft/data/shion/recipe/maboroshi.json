@@ -17,7 +17,7 @@
       "minecraft:item_model": "shion:maboroshi",
       "minecraft:jukebox_playable": "shion:maboroshi",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_maboroshi",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }

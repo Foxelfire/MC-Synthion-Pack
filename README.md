@@ -7,7 +7,7 @@ This combined data and resource pack currently adds,
 ### Installation Instructions (for server owners) (that's you, Shion!)
 #### Step 1:
 - Download the .zip of Shioncraft from the releases page (when it releases)
-- Open/find your server files, and go to [your-world-name]/datapacks
+- Open/find your server files, and go to [your world's name]/datapacks
 - Place the .zip in that folder
 #### Step 2:
 - Upload the .zip you just placed (but keep it there!) to [MCPacks](https://mcpacks.dev/)

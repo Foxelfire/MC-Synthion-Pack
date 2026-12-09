@@ -17,7 +17,7 @@
       "minecraft:item_model": "shion:dear_future_self",
       "minecraft:jukebox_playable": "shion:dear_future_self",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_dear_future_self",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }

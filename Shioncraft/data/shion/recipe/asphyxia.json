@@ -17,7 +17,7 @@
       "minecraft:item_model": "shion:asphyxia",
       "minecraft:jukebox_playable": "shion:asphyxia",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_comet",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }
