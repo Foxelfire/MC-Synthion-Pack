@@ -18,7 +18,7 @@
       "minecraft:jukebox_playable": "shion:sky_blue",
       "minecraft:item_name": {
         "translate": "item.shion.music_disc_sky_blue",
-        "fallback": "Music Disc - Sky Blue"
+        "fallback": "Music Disc"
       }
     }
   }

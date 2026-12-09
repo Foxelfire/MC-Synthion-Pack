@@ -4,13 +4,64 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="398c45f9-ee35-4010-bcf4-8e96f2be4f7b" name="Changes" comment="Initial commit">
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/lang/en_us.json" beforeDir="false" />
+    <list default="true" id="398c45f9-ee35-4010-bcf4-8e96f2be4f7b" name="Changes" comment="Music Disks">
+      <change afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/item/music_disc_asphyxia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/item/music_disc_swift.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/minecraft/font/default.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/minecraft/font/default.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/minecraft/lang/en_us.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/minecraft/lang/en_us.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/items/comet.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/items/asphyxia.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/items/imaginary_love_story.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/items/swift.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/models/item/comet.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/models/item/asphyxia.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/models/item/imaginary_love_story.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/models/item/swift.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/sounds.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/sounds.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/symbols/symbols.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/symbols/symbols.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/dorime.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/dorime.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/hmm.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/hmm.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_cheer.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_lfg.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_lfg.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_sob.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_sob.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_lfg.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_lfg_old.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_lol.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_lol.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_love.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_love.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_mc.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_mc.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_piano.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_piano.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_sob.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_thumbs_up.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_thumbs_up.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_vibing.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_vibing.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/smol_shion_freak.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/smol_shion_freak.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/synth_sob.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/synth_sob.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/aurora.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/aurora.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/blossom.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/blossom.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/comet.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/asphyxia.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/cyanotype.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/cyanotype.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/dear_future_self.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/dear_future_self.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/deep_sea_adventure.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/deep_sea_adventure.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/far_far_away.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/far_far_away.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/flow.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/flow.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/imaginary_love_story.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/swift.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/lone_wolf.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/lone_wolf.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/maboroshi.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/maboroshi.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/main_heroine.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/main_heroine.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/shoujo_rei.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/shoujo_rei.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/sky_blue.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/sky_blue.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/stasis.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/stasis.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/vividvelocity.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/vividvelocity.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/aurora.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/aurora.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/blossom.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/blossom.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/comet.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/asphyxia.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/cyanotype.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/cyanotype.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/dear_future_self.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/dear_future_self.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/deep_sea_adventure.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/deep_sea_adventure.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/far_far_away.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/far_far_away.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/flow.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/flow.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/imaginary_love_story.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/swift.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/lone_wolf.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/lone_wolf.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/maboroshi.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/maboroshi.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/main_heroine.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/main_heroine.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/shoujo_rei.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/shoujo_rei.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/sky_blue.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/sky_blue.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/stasis.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/stasis.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/vividvelocity.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/data/shion/recipe/vividvelocity.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,21 +82,21 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0000000000105493" />
-      <entry key="M5" value="1.000262560774803" />
-      <entry key="M10" value="1.1145807350465704" />
-      <entry key="M15" value="1.9722131090116104" />
-      <entry key="M30" value="10.30594275186066" />
-      <entry key="H1" value="42.28113257513214" />
-      <entry key="H2" value="155.44062588247434" />
-      <entry key="H4" value="401.5362552869629" />
-      <entry key="D1" value="1036.9633147976015" />
-      <entry key="W1" value="1235.8910121702731" />
+      <entry key="S2" value="1.0000000311541588" />
+      <entry key="S5" value="1.0009946446480396" />
+      <entry key="S10" value="1.0332623342815423" />
+      <entry key="S30" value="1.8827705425338161" />
+      <entry key="S60" value="4.65616555781246" />
+      <entry key="M2" value="10.405246641863881" />
+      <entry key="M5" value="22.821931498680005" />
+      <entry key="M10" value="35.76936587337532" />
+      <entry key="M15" value="44.09695571201769" />
+      <entry key="M30" value="58.97631416350381" />
+      <entry key="H1" value="81.1405131796319" />
+      <entry key="H2" value="147.7591332287078" />
+      <entry key="H4" value="344.0687831179541" />
+      <entry key="D1" value="1076.5290737719256" />
+      <entry key="W1" value="1353.3137390077065" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -53,37 +104,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="2.4350981717187585E-182" />
-      <entry key="S60" value="1.560480109380967E-91" />
-      <entry key="M2" value="3.9503045299428075E-46" />
-      <entry key="M5" value="6.941440316266926E-19" />
-      <entry key="M10" value="8.982450836629851E-10" />
-      <entry key="M15" value="1.0607723659593661E-6" />
-      <entry key="M30" value="0.0015048800288692584" />
-      <entry key="H1" value="0.06864655883253007" />
-      <entry key="H2" value="0.5059423837989535" />
-      <entry key="H4" value="1.409864541666863" />
-      <entry key="D1" value="3.3576783669341794" />
-      <entry key="W1" value="3.901096694151255" />
+      <entry key="S30" value="6.95370928507716E-296" />
+      <entry key="S60" value="2.6369886774944338E-148" />
+      <entry key="M2" value="1.6238861982123557E-74" />
+      <entry key="M5" value="3.0691604944245468E-30" />
+      <entry key="M10" value="1.888773373015451E-15" />
+      <entry key="M15" value="1.7410538317775246E-10" />
+      <entry key="M30" value="1.927954941254091E-5" />
+      <entry key="H1" value="0.007769915073844293" />
+      <entry key="H2" value="0.17021577749861294" />
+      <entry key="H4" value="0.8177616939099672" />
+      <entry key="D1" value="3.0662953785012084" />
+      <entry key="W1" value="3.8508318688494962" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0802141185976815" />
-      <entry key="MS500" value="0.6037402957432482" />
-      <entry key="S2" value="0.88148015790717" />
-      <entry key="S5" value="0.9507908997003193" />
-      <entry key="S10" value="0.9750850730578944" />
-      <entry key="S30" value="0.9916250808860375" />
-      <entry key="S60" value="0.9958037361277761" />
-      <entry key="M2" value="0.997899662365323" />
-      <entry key="M5" value="0.9994218781662718" />
-      <entry key="M10" value="1.1141571075550443" />
-      <entry key="M15" value="1.9719168108599767" />
-      <entry key="M30" value="10.307226625956426" />
-      <entry key="H1" value="42.3494621028172" />
-      <entry key="H2" value="155.9459482890103" />
-      <entry key="H4" value="402.9453323356647" />
-      <entry key="D1" value="1040.3206751371104" />
-      <entry key="W1" value="1239.792055499626" />
+      <entry key="MS100" value="0.8888426811665702" />
+      <entry key="MS500" value="0.9767085289622274" />
+      <entry key="S2" value="0.9941256023081665" />
+      <entry key="S5" value="0.9986389281145842" />
+      <entry key="S10" value="1.032054654004139" />
+      <entry key="S30" value="1.882109843894463" />
+      <entry key="S60" value="4.655417107505472" />
+      <entry key="M2" value="10.404430640045973" />
+      <entry key="M5" value="22.821182371437267" />
+      <entry key="M10" value="35.76874393573292" />
+      <entry key="M15" value="44.096427941335754" />
+      <entry key="M30" value="58.97594458207965" />
+      <entry key="H1" value="81.1479247961631" />
+      <entry key="H2" value="147.92887441082013" />
+      <entry key="H4" value="344.88590343576806" />
+      <entry key="D1" value="1079.5950367873538" />
+      <entry key="W1" value="1357.164511863118" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -95,30 +146,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/foxel/Projects/Code/ShionSMP Pack/Shioncraft/data/shion/recipe&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/foxel/Projects/Code/ShionSMP Pack/Shioncraft/assets/shion/sounds/records",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Shioncraft/assets/shion/sounds/records" />
+      <recent name="$PROJECT_DIR$/Shioncraft/assets/shion/textures/item" />
       <recent name="$PROJECT_DIR$/Shioncraft/data/shion/recipe" />
       <recent name="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song" />
       <recent name="$PROJECT_DIR$/Shioncraft/assets/shion/items" />
-      <recent name="$PROJECT_DIR$/Shioncraft/assets/shion/models/item" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Shioncraft/data/minecraft" />
@@ -174,6 +226,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
+    <MESSAGE value="Music Disks" />
+    <option name="LAST_COMMIT_MESSAGE" value="Music Disks" />
   </component>
 </project>

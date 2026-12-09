@@ -18,7 +18,7 @@
       "minecraft:jukebox_playable": "shion:cyanotype",
       "minecraft:item_name": {
         "translate": "item.shion.music_disc_cyanotype",
-        "fallback": "Music Disc - Cyanotype"
+        "fallback": "Music Disc"
       }
     }
   }

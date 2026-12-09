@@ -18,7 +18,7 @@
       "minecraft:jukebox_playable": "shion:far_far_away",
       "minecraft:item_name": {
         "translate": "item.shion.music_disc_far_far_away",
-        "fallback": "Music Disc - In a land far, far away"
+        "fallback": "Music Disc"
       }
     }
   }

@@ -4,7 +4,7 @@
     "translate": "jukebox_song.shion.cyanotype",
     "fallback": "Synthion - Cyanotype (Cyanotype EP)"
   },
-  "length_in_seconds": 100.0,
+  "length_in_seconds": 277,
   "sound_event": {
     "sound_id": "shion:music_disc.cyanotype"
   }

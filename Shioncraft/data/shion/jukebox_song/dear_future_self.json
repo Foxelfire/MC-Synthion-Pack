@@ -4,7 +4,7 @@
     "translate": "jukebox_song.shion.dear_future_self",
     "fallback": "Synthion - Dear future self (Lone Wolf)"
   },
-  "length_in_seconds": 100.0,
+  "length_in_seconds": 255,
   "sound_event": {
     "sound_id": "shion:music_disc.dear_future_self"
   }

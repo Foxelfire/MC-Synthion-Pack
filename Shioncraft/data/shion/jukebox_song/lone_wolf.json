@@ -4,7 +4,7 @@
     "translate": "jukebox_song.shion.lone_wolf",
     "fallback": "Synthion - Lone Wolf (Lone Wolf)"
   },
-  "length_in_seconds": 100.0,
+  "length_in_seconds": 233,
   "sound_event": {
     "sound_id": "shion:music_disc.lone_wolf"
   }

@@ -4,7 +4,7 @@
     "translate": "jukebox_song.shion.blossom",
     "fallback": "Synthion - Blossom (Fairy Tale EP)"
   },
-  "length_in_seconds": 100.0,
+  "length_in_seconds": 219,
   "sound_event": {
     "sound_id": "shion:music_disc.blossom"
   }

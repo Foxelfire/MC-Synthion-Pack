@@ -18,7 +18,7 @@
       "minecraft:jukebox_playable": "shion:aurora",
       "minecraft:item_name": {
         "translate": "item.shion.music_disc_aurora",
-        "fallback": "Music Disc - Aurora"
+        "fallback": "Music Disc"
       }
     }
   }

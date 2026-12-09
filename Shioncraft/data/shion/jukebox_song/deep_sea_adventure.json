@@ -4,7 +4,7 @@
     "translate": "jukebox_song.shion.deep_sea_adventure",
     "fallback": "Synthion - deep sea adventure (Aquamarine)"
   },
-  "length_in_seconds": 100.0,
+  "length_in_seconds": 312,
   "sound_event": {
     "sound_id": "shion:music_disc.deep_sea_adventure"
   }

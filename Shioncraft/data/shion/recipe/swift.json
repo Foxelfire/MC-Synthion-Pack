@@ -8,17 +8,17 @@
   "key": {
     "D": "#minecraft:music_discs",
     "A": "minecraft:amethyst_shard",
-    "l": "minecraft:lime_dye"
+    "l": "minecraft:wind_charge"
   },
   "result": {
     "id": "minecraft:music_disc_13",
     "count": 1,
     "components": {
-      "minecraft:item_model": "shion:comet",
-      "minecraft:jukebox_playable": "shion:comet",
+      "minecraft:item_model": "shion:swift",
+      "minecraft:jukebox_playable": "shion:swift",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_comet",
-        "fallback": "Music Disc - Comet"
+        "translate": "item.shion.music_disc_swift",
+        "fallback": "Music Disc"
       }
     }
   }

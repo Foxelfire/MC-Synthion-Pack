@@ -1,4 +1,12 @@
 {
+  "music_disc.asphyxia": {
+    "sounds": [
+      {
+        "name": "shion:records/asphyxia",
+        "stream": true
+      }
+    ]
+  },
   "music_disc.aurora": {
     "sounds": [
       {
@@ -11,14 +19,6 @@
     "sounds": [
       {
         "name": "shion:records/blossom",
-        "stream": true
-      }
-    ]
-  },
-  "music_disc.comet": {
-    "sounds": [
-      {
-        "name": "shion:records/comet",
         "stream": true
       }
     ]
@@ -59,14 +59,6 @@
     "sounds": [
       {
         "name": "shion:records/flow",
-        "stream": true
-      }
-    ]
-  },
-  "music_disc.imaginary_love_story": {
-    "sounds": [
-      {
-        "name": "shion:records/imaginary_love_story",
         "stream": true
       }
     ]
@@ -115,6 +107,14 @@
     "sounds": [
       {
         "name": "shion:records/stasis",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.swift": {
+    "sounds": [
+      {
+        "name": "shion:records/swift",
         "stream": true
       }
     ]

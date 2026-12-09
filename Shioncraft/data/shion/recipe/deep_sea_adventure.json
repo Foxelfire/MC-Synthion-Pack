@@ -18,7 +18,7 @@
       "minecraft:jukebox_playable": "shion:deep_sea_adventure",
       "minecraft:item_name": {
         "translate": "item.shion.music_disc_deep_sea_adventure",
-        "fallback": "Music Disc - Deep Sea Adventure"
+        "fallback": "Music Disc"
       }
     }
   }

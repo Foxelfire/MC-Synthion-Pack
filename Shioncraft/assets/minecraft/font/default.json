@@ -3,10 +3,160 @@
     {
       "type": "bitmap",
       "file": "shion:font/shion_sob.png",
-      "height": 16,
-      "ascent": 15,
+      "height": 8,
+      "ascent": 7,
       "chars": [
-        ""
+        "\uE000"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_cheer.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE001"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_lfg.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE002"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/hmm.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE003"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/dorime.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE004"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/kanpeki.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE005"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/sacabambaspishion.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE006"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_lol.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE007"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_love.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE008"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_mc.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE009"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_piano.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE00a"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_pien.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE00b"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_thumbs_up.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE00c"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/shion_vibing.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE00d"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/smol_shion_freak.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE00e"
+      ],
+      "filter": {}
+    },
+    {
+      "type": "bitmap",
+      "file": "shion:font/synth_sob.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE00f"
       ],
       "filter": {}
     }

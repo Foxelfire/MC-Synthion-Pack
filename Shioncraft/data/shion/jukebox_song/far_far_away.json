@@ -4,7 +4,7 @@
     "translate": "jukebox_song.shion.far_far_away",
     "fallback": "Synthion - In a land far, far away (Fairy Tale EP)"
   },
-  "length_in_seconds": 100.0,
+  "length_in_seconds": 191,
   "sound_event": {
     "sound_id": "shion:music_disc.far_far_away"
   }
