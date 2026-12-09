@@ -1,9 +1,10 @@
-## ShionSMP Combined Resource + Datapack
-### !! In development! Do not actually use yet! !!
+## ShionSMP Resource and Datapack
 ### Hi, this is Foxelfire's pack, designed for Synthion's Minecraft server.
 This combined data and resource pack currently adds,
 - Synthion Discord emotes in Minecraft chat!
 - New craftable music discs with all my favorite Synthion songs!
+
+Note about the emotes: they're only easily typable if you have the [Symbol Chat Mod](https://modrinth.com/mod/symbol-chat) installed, but they're viewable by everyone. This is a limitation of Minecraft's text system and will likely not be fixed.
 ### Installation Instructions (for server owners) (that's you, Shion!)
 #### Step 1:
 - Download the .zip of Shioncraft from the releases page (when it releases)
