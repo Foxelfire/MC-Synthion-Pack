@@ -17,7 +17,7 @@
       "minecraft:item_model": "shion:shoujo_rei",
       "minecraft:jukebox_playable": "shion:shoujo_rei",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_shoujo_rei",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }

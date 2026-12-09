@@ -14,10 +14,10 @@
     "id": "minecraft:music_disc_13",
     "count": 1,
     "components": {
-      "minecraft:item_model": "shion:aurora",
-      "minecraft:jukebox_playable": "shion:aurora",
+      "minecraft:item_model": "shion:flow",
+      "minecraft:jukebox_playable": "shion:flow",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_aurora",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }

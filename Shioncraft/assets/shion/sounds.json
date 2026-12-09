@@ -111,10 +111,10 @@
       }
     ]
   },
-  "music_disc.swift": {
+  "music_disc.starlight": {
     "sounds": [
       {
-        "name": "shion:records/swift",
+        "name": "shion:records/starlight",
         "stream": true
       }
     ]

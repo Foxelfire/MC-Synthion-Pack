@@ -17,7 +17,7 @@
       "minecraft:item_model": "shion:stasis",
       "minecraft:jukebox_playable": "shion:stasis",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_stasis",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }

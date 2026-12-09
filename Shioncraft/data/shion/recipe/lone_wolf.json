@@ -17,7 +17,7 @@
       "minecraft:item_model": "shion:lone_wolf",
       "minecraft:jukebox_playable": "shion:lone_wolf",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_lone_wolf",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }

@@ -8,7 +8,7 @@
   "key": {
     "D": "#minecraft:music_discs",
     "A": "minecraft:amethyst_shard",
-    "l": "minecraft:glow_ink_sac"
+    "l": "minecraft:emerald"
   },
   "result": {
     "id": "minecraft:music_disc_13",
@@ -17,7 +17,7 @@
       "minecraft:item_model": "shion:aurora",
       "minecraft:jukebox_playable": "shion:aurora",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_aurora",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }

@@ -8,16 +8,16 @@
   "key": {
     "D": "#minecraft:music_discs",
     "A": "minecraft:amethyst_shard",
-    "l": "minecraft:wind_charge"
+    "l": "minecraft:glow_ink_sac"
   },
   "result": {
     "id": "minecraft:music_disc_13",
     "count": 1,
     "components": {
-      "minecraft:item_model": "shion:swift",
-      "minecraft:jukebox_playable": "shion:swift",
+      "minecraft:item_model": "shion:starlight",
+      "minecraft:jukebox_playable": "shion:starlight",
       "minecraft:item_name": {
-        "translate": "item.shion.music_disc_swift",
+        "translate": "item.shion.music_disc",
         "fallback": "Music Disc"
       }
     }
