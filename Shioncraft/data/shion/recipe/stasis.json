@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lAl",
+    "ADA",
+    "lAl"
+  ],
+  "key": {
+    "D": "#minecraft:music_discs",
+    "A": "minecraft:prismarine_crystals",
+    "l": "minecraft:white_dye"
+  },
+  "result": {
+    "id": "minecraft:music_disc_13",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "shion:stasis",
+      "minecraft:jukebox_playable": "shion:stasis",
+      "minecraft:item_name": {
+        "translate": "item.shion.music_disc_stasis",
+        "fallback": "Music Disc - Stasis"
+      }
+    }
+  }
+}

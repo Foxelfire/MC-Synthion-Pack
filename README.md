@@ -1,7 +1,7 @@
 ## ShionSMP Combined Resource + Datapack
-### In development! Do not actually use yet!
+### !! In development! Do not actually use yet! !!
 ### Hi, this is Foxelfire's pack, designed for Synthion's Minecraft server.
-This combined data and resource pack adds, among other things,
+This combined data and resource pack currently adds,
 - Synthion Discord emotes in Minecraft chat!
 - New craftable music discs with all my favorite Synthion songs!
 ### Installation Instructions (for server owners) (that's you, Shion!)
@@ -24,6 +24,3 @@ This combined data and resource pack adds, among other things,
 - If you want to force players to download the pack when they join the server to avoid glitches,
 - Go back into server.properties, look for the line "require-resource-pack=" and add "true"
 - If it's not there, just hit paste in "require-resource-pack=true" on a new line.
-### Known ~~issues~~ quirks
-- While the emotes are visible to players, and can be typed either directly through the [Symbol Chat Mod](https://modrinth.com/mod/symbol-chat) or with the datapack's server-side auto substitution (ex. :shionSob: → 16x16 image), the discord bot ShionSMP and all external programs (including copying and pasting from MC chat) will see them as white squares. This is a limitation of Minecraft's text system, and will likely not be fixed.
-- The emotes are super low-res! Again, Minecraft's text system not allowing better ways to do them like direct image insertion or text ligatures. Sorry!

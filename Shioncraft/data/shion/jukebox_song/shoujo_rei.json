@@ -1,0 +1,11 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "jukebox_song.shion.shoujo_rei",
+    "fallback": "Synthion feat. Yuuna Nini - 少女レイ"
+  },
+  "length_in_seconds": 100.0,
+  "sound_event": {
+    "sound_id": "shion:music_disc.shoujo_rei"
+  }
+}

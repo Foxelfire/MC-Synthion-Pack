@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lAl",
+    "ADA",
+    "lAl"
+  ],
+  "key": {
+    "D": "#minecraft:music_discs",
+    "A": "minecraft:amethyst_shard",
+    "l": "minecraft:cherry_sapling"
+  },
+  "result": {
+    "id": "minecraft:music_disc_13",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "shion:blossom",
+      "minecraft:jukebox_playable": "shion:blossom",
+      "minecraft:item_name": {
+        "translate": "item.shion.music_disc_blossom",
+        "fallback": "Music Disc - Blossom"
+      }
+    }
+  }
+}

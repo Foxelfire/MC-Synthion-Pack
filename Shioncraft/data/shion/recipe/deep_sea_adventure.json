@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lAl",
+    "ADA",
+    "lAl"
+  ],
+  "key": {
+    "D": "#minecraft:music_discs",
+    "A": "minecraft:prismarine_crystals",
+    "l": "minecraft:blue_dye"
+  },
+  "result": {
+    "id": "minecraft:music_disc_13",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "shion:deep_sea_adventure",
+      "minecraft:jukebox_playable": "shion:deep_sea_adventure",
+      "minecraft:item_name": {
+        "translate": "item.shion.music_disc_deep_sea_adventure",
+        "fallback": "Music Disc - Deep Sea Adventure"
+      }
+    }
+  }
+}

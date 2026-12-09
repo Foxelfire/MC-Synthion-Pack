@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="398c45f9-ee35-4010-bcf4-8e96f2be4f7b" name="Changes" comment="Initial commit">
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/lang/en_us.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_cheer.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_lfg.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_lfg.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_sob.png" beforeDir="false" afterPath="$PROJECT_DIR$/Shioncraft/assets/shion/textures/font/shion_sob.png" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="README" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000000105493" />
+      <entry key="M5" value="1.000262560774803" />
+      <entry key="M10" value="1.1145807350465704" />
+      <entry key="M15" value="1.9722131090116104" />
+      <entry key="M30" value="10.30594275186066" />
+      <entry key="H1" value="42.28113257513214" />
+      <entry key="H2" value="155.44062588247434" />
+      <entry key="H4" value="401.5362552869629" />
+      <entry key="D1" value="1036.9633147976015" />
+      <entry key="W1" value="1235.8910121702731" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="2.4350981717187585E-182" />
+      <entry key="S60" value="1.560480109380967E-91" />
+      <entry key="M2" value="3.9503045299428075E-46" />
+      <entry key="M5" value="6.941440316266926E-19" />
+      <entry key="M10" value="8.982450836629851E-10" />
+      <entry key="M15" value="1.0607723659593661E-6" />
+      <entry key="M30" value="0.0015048800288692584" />
+      <entry key="H1" value="0.06864655883253007" />
+      <entry key="H2" value="0.5059423837989535" />
+      <entry key="H4" value="1.409864541666863" />
+      <entry key="D1" value="3.3576783669341794" />
+      <entry key="W1" value="3.901096694151255" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0802141185976815" />
+      <entry key="MS500" value="0.6037402957432482" />
+      <entry key="S2" value="0.88148015790717" />
+      <entry key="S5" value="0.9507908997003193" />
+      <entry key="S10" value="0.9750850730578944" />
+      <entry key="S30" value="0.9916250808860375" />
+      <entry key="S60" value="0.9958037361277761" />
+      <entry key="M2" value="0.997899662365323" />
+      <entry key="M5" value="0.9994218781662718" />
+      <entry key="M10" value="1.1141571075550443" />
+      <entry key="M15" value="1.9719168108599767" />
+      <entry key="M30" value="10.307226625956426" />
+      <entry key="H1" value="42.3494621028172" />
+      <entry key="H2" value="155.9459482890103" />
+      <entry key="H4" value="402.9453323356647" />
+      <entry key="D1" value="1040.3206751371104" />
+      <entry key="W1" value="1239.792055499626" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3N9wSXHI5lElZIPZvvBiFk2pEQC" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/foxel/Projects/Code/ShionSMP Pack/Shioncraft/data/shion/recipe&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Shioncraft/data/shion/recipe" />
+      <recent name="$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song" />
+      <recent name="$PROJECT_DIR$/Shioncraft/assets/shion/items" />
+      <recent name="$PROJECT_DIR$/Shioncraft/assets/shion/models/item" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Shioncraft/data/minecraft" />
+      <recent name="$PROJECT_DIR$/Shioncraft/data/shion" />
+      <recent name="$PROJECT_DIR$/Shioncraft/assets/minecraft" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/Shioncraft/assets/shion" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="ShionSMP Pack" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="ShionSMP Pack" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="398c45f9-ee35-4010-bcf4-8e96f2be4f7b" name="Changes" comment="" />
+      <created>1796672595478</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796672595478</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
+  </component>
+</project>

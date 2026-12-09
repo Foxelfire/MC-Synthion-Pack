@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lAl",
+    "ADA",
+    "lAl"
+  ],
+  "key": {
+    "D": "#minecraft:music_discs",
+    "A": "minecraft:cobblestone",
+    "l": "minecraft:light_gray_dye"
+  },
+  "result": {
+    "id": "minecraft:music_disc_13",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "shion:main_heroine",
+      "minecraft:jukebox_playable": "shion:main_heroine",
+      "minecraft:item_name": {
+        "translate": "item.shion.music_disc_main_heroine",
+        "fallback": "Music Disc - Main Heroine"
+      }
+    }
+  }
+}

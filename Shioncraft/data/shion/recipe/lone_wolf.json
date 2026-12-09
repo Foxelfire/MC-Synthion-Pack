@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lAl",
+    "ADA",
+    "lAl"
+  ],
+  "key": {
+    "D": "#minecraft:music_discs",
+    "A": "minecraft:cobblestone",
+    "l": "minecraft:gray_dye"
+  },
+  "result": {
+    "id": "minecraft:music_disc_13",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "shion:lone_wolf",
+      "minecraft:jukebox_playable": "shion:lone_wolf",
+      "minecraft:item_name": {
+        "translate": "item.shion.music_disc_lone_wolf",
+        "fallback": "Music Disc - Lone Wolf"
+      }
+    }
+  }
+}

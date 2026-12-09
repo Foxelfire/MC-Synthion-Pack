@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lAl",
+    "ADA",
+    "lAl"
+  ],
+  "key": {
+    "D": "#minecraft:music_discs",
+    "A": "minecraft:amethyst_shard",
+    "l": "minecraft:pink_dye"
+  },
+  "result": {
+    "id": "minecraft:music_disc_13",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "shion:shoujo_rei",
+      "minecraft:jukebox_playable": "shion:shoujo_rei",
+      "minecraft:item_name": {
+        "translate": "item.shion.music_disc_shoujo_rei",
+        "fallback": "Music Disc - Shoujo Rei"
+      }
+    }
+  }
+}

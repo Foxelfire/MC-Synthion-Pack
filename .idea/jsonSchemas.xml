@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JsonSchemaMappingsProjectConfiguration">
+    <state>
+      <map>
+        <entry key="Minecraft Data Pack Metadata">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="Minecraft Data Pack Metadata" />
+              <option name="relativePathToSchema" value="https://www.schemastore.org/minecraft-pack-mcmeta.json" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="Shioncraft/pack.mcmeta" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="Minecraft Data Pack Tag">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="Minecraft Data Pack Tag" />
+              <option name="relativePathToSchema" value="https://www.schemastore.org/minecraft-tag.json" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="Shioncraft/data/shion/tags/item/music_discs.json" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="Shioncraft/data/minecraft/tags/item/music_discs.json" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="Minecraft Resource Pack Lang">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="Minecraft Resource Pack Lang" />
+              <option name="relativePathToSchema" value="https://www.schemastore.org/minecraft-lang.json" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="Shioncraft/assets/minecraft/lang/ja_jp.json" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="Shioncraft/assets/minecraft/lang/ko_kr.json" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="Shioncraft/assets/minecraft/lang/en_us.json" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="Minecraft Resourcepack Sounds">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="Minecraft Resourcepack Sounds" />
+              <option name="relativePathToSchema" value="https://raw.githubusercontent.com/AxoCode/json-schema/master/minecraft/sounds.json" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="Shioncraft/assets/shion/sounds.json" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="No JSON schema">
+          <value>
+            <SchemaInfo>
+              <option name="ignoredFile" value="true" />
+              <option name="name" value="No JSON schema" />
+              <option name="relativePathToSchema" value="" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="file://$PROJECT_DIR$/Shioncraft/assets/shion/models/item/flow.json" />
+                  </Item>
+                </list>
+              </option>
+              <option name="isIgnoredFile" value="true" />
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="No JSON schema1">
+          <value>
+            <SchemaInfo>
+              <option name="ignoredFile" value="true" />
+              <option name="name" value="No JSON schema" />
+              <option name="relativePathToSchema" value="" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="file://$PROJECT_DIR$/Shioncraft/assets/shion/items/flow.json" />
+                  </Item>
+                </list>
+              </option>
+              <option name="isIgnoredFile" value="true" />
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="No JSON schema11">
+          <value>
+            <SchemaInfo>
+              <option name="ignoredFile" value="true" />
+              <option name="name" value="No JSON schema" />
+              <option name="relativePathToSchema" value="" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="file://$PROJECT_DIR$/Shioncraft/data/shion/jukebox_song/flow.json" />
+                  </Item>
+                </list>
+              </option>
+              <option name="isIgnoredFile" value="true" />
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="No JSON schema111">
+          <value>
+            <SchemaInfo>
+              <option name="ignoredFile" value="true" />
+              <option name="name" value="No JSON schema" />
+              <option name="relativePathToSchema" value="" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="file://$PROJECT_DIR$/Shioncraft/data/shion/recipe/flow.json" />
+                  </Item>
+                </list>
+              </option>
+              <option name="isIgnoredFile" value="true" />
+            </SchemaInfo>
+          </value>
+        </entry>
+      </map>
+    </state>
+  </component>
+</project>

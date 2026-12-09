@@ -1,0 +1,130 @@
+{
+  "music_disc.aurora": {
+    "sounds": [
+      {
+        "name": "shion:records/aurora",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.blossom": {
+    "sounds": [
+      {
+        "name": "shion:records/blossom",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.comet": {
+    "sounds": [
+      {
+        "name": "shion:records/comet",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.cyanotype": {
+    "sounds": [
+      {
+        "name": "shion:records/cyanotype",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.dear_future_self": {
+    "sounds": [
+      {
+        "name": "shion:records/dear_future_self",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.deep_sea_adventure": {
+    "sounds": [
+      {
+        "name": "shion:records/deep_sea_adventure",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.far_far_away": {
+    "sounds": [
+      {
+        "name": "shion:records/far_far_away",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.flow": {
+    "sounds": [
+      {
+        "name": "shion:records/flow",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.imaginary_love_story": {
+    "sounds": [
+      {
+        "name": "shion:records/imaginary_love_story",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.lone_wolf": {
+    "sounds": [
+      {
+        "name": "shion:records/lone_wolf",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.maboroshi": {
+    "sounds": [
+      {
+        "name": "shion:records/maboroshi",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.main_heroine": {
+    "sounds": [
+      {
+        "name": "shion:records/main_heroine",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.shoujo_rei": {
+    "sounds": [
+      {
+        "name": "shion:records/shoujo_rei",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.sky_blue": {
+    "sounds": [
+      {
+        "name": "shion:records/sky_blue",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.stasis": {
+    "sounds": [
+      {
+        "name": "shion:records/stasis",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.vividvelocity": {
+    "sounds": [
+      {
+        "name": "shion:records/vividvelocity",
+        "stream": true
+      }
+    ]
+  }
+}
