@@ -6,14 +6,14 @@ This combined data and resource pack currently adds,
 
 Note about the emotes: they're only easily typable if you have the [Symbol Chat Mod](https://modrinth.com/mod/symbol-chat) installed, but they're viewable by everyone. This is a limitation of Minecraft's text system and will likely not be fixed.
 ### Installation Instructions (for singleplayer use or testing)
-- Download both .zips from the releases page (when it releases)
+- Download both .zips from the releases page
 - Go to your .minecraft folder
 - Put ShionPack-resource.zip into the resourcepacks folder
 - Put ShionPack-data.zip into your saves/[your world's name]/datapacks folder
 - That's it!
 ### Installation Instructions (for server owners) (that's you, Shion!)
 #### Step 1:
-- Download both .zips from the releases page (when it releases)
+- Download both .zips from the releases page
 - Open/find your server files, and go to [your world's name]/datapacks
 - Place the ShionPack-data.zip in that folder
 #### Step 2:
